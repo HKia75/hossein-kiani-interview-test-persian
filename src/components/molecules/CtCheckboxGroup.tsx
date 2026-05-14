@@ -30,7 +30,7 @@ const CtCheckboxGroup: React.FC<CtCheckboxGroupProps> = ({
                 {options.map((option) => (
                     <div
                         key={option.id}
-                        className="border-grey-200 flex items-center rounded-2xl border bg-[#FCFCFC] px-4 py-2"
+                        className="border-grey-200 bg-white-2 flex items-center rounded-2xl border px-4 py-2"
                     >
                         <input
                             type="checkbox"

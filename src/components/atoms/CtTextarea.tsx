@@ -34,12 +34,14 @@ const CtTextarea: React.FC<CtTextareaProps> = ({
                 id={textareaId}
                 {...registration}
                 {...props}
-                className={`typography-12-medium w-full rounded-2xl border bg-[#FCFCFC] p-2 focus:outline-none ${
+                className={`typography-12-medium bg-white-2 w-full rounded-2xl border p-2 focus:outline-none ${
                     error ? "border-red-500" : "border-grey-200"
                 } ${className}`}
             />
             {error && (
-                <span className="typography-12-medium text-red-500">{error}</span>
+                <span className="typography-12-medium text-red-500">
+                    {error}
+                </span>
             )}
         </div>
     );

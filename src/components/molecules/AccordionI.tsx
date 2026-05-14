@@ -24,7 +24,7 @@ export const Accordion: React.FC<AccordionItemProps> = ({
 
     return (
         <div
-            className="border-grey-200 mb-4 rounded-lg border bg-[#FCFCFC] px-4 py-2 md:px-6 md:py-4.5"
+            className="border-grey-200 bg-white-2 mb-4 rounded-lg border px-4 py-2 md:px-6 md:py-4.5"
             onClick={toggleAccordion}
         >
             <div className="flex items-center justify-between">
