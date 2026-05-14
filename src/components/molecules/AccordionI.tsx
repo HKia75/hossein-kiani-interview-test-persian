@@ -23,13 +23,17 @@ export const Accordion: React.FC<AccordionItemProps> = ({
     };
 
     return (
-        <div className="border-grey-200 mb-4 rounded-lg border bg-[#FCFCFC] px-4">
-            <div className="flex items-center justify-between px-6 py-4.5">
-                <h3 className="typography-16-bold text-black-900 pr-4">
+        <div
+            className="border-grey-200 mb-4 rounded-lg border bg-[#FCFCFC] px-4 py-2 md:px-6 md:py-4.5"
+            onClick={toggleAccordion}
+        >
+            <div className="flex items-center justify-between">
+                <h3 className="typography-12-bold md:typography-16-bold text-black-900">
                     {question}
                 </h3>
                 <CtButton
                     onClick={toggleAccordion}
+                    className="p-1!"
                     variant="transparent"
                     aria-label={isExpanded ? "بستن پاسخ" : "باز کردن پاسخ"}
                 >
@@ -42,15 +46,15 @@ export const Accordion: React.FC<AccordionItemProps> = ({
             </div>
 
             <div
-                className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                className={`mt-4 overflow-hidden transition-all duration-300 ease-in-out ${
                     isExpanded
                         ? "mb-4 max-h-96 opacity-100"
                         : "max-h-0 opacity-0"
                 }`}
             >
-                <div className="pb-4 leading-relaxed text-gray-600">
+                <p className="typography-12-medium md:typography-14-medium">
                     {answer}
-                </div>
+                </p>
             </div>
         </div>
     );

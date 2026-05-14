@@ -5,9 +5,15 @@ interface CtNavLinkProps {
     href: string;
     children: React.ReactNode;
     isActive?: boolean;
+    onClick?: () => void;
 }
 
-function CtNavLink({ href, children, isActive = false }: CtNavLinkProps) {
+function CtNavLink({
+    href,
+    children,
+    isActive = false,
+    onClick,
+}: CtNavLinkProps) {
     return (
         <Link
             href={href}
@@ -17,6 +23,7 @@ function CtNavLink({ href, children, isActive = false }: CtNavLinkProps) {
                     : "text-black-200 hover:text-black-500 typography-14-medium"
             }`}
             aria-current={isActive ? "page" : undefined}
+            onClick={onClick} // Add this line
         >
             {children}
         </Link>

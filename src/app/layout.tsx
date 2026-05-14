@@ -17,8 +17,12 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="fa-IR" dir="rtl" className={`h-full antialiased`}>
-            <body className="bg-[#F9F9F9] relative flex min-h-full flex-col pt-20">
+        <html
+            lang="fa-IR"
+            dir="rtl"
+            className={`h-full scroll-smooth antialiased`}
+        >
+            <body className="relative flex min-h-full flex-col bg-[#F9F9F9] pt-20">
                 <HeaderOrganism />
                 {children}
             </body>

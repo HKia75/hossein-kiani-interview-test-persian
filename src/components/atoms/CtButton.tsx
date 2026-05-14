@@ -1,3 +1,4 @@
+"use client";
 import Link from "next/link";
 import React, { ButtonHTMLAttributes, ReactNode } from "react";
 import CtLoadingIcon from "./icons/CtLoadingIcon";
@@ -35,7 +36,6 @@ const variantClasses: Record<ButtonVariant, string> = {
     bg-transparent  active:outline-none
   `,
 };
-
 
 const iconOnlyClasses = "p-2! flex items-center justify-center";
 

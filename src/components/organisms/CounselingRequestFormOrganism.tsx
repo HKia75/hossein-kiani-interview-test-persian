@@ -103,7 +103,10 @@ const CounselingRequestFormOrganism: React.FC = () => {
     };
 
     return (
-        <section className="px-4 py-8 md:px-30 md:py-16">
+        <section
+            className="px-4 py-8 md:px-30 md:py-16"
+            id="CounselingRequestFormOrganism"
+        >
             <h2 className="typography-20-bold text-black-900 mb-6 text-center">
                 فرم دریافت مشاوره
             </h2>
