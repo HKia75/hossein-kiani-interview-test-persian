@@ -7,21 +7,54 @@ import "swiper/css/navigation";
 import Image from "next/image";
 import CtButton from "../atoms/CtButton";
 import { Suspense } from "react";
-
-interface SliderType {
-    id: number;
-    title: string;
-    content: string;
-    icon: string;
-}
+import { slidesData } from "@/data/slides";
+import { motion, Variants } from "framer-motion";
 
 function SliderOrganism() {
+    const containerVariants: Variants = {
+        hidden: { opacity: 0 },
+        visible: {
+            opacity: 1,
+            transition: {
+                staggerChildren: 0.1,
+                delayChildren: 0.2,
+            },
+        },
+    };
+
+    const slideVariants: Variants = {
+        hidden: { opacity: 0, y: 50, scale: 0.9 },
+        visible: {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            transition: { duration: 0.5, ease: "easeOut" },
+        },
+    };
+
     return (
-        <section className="px relative mb-15 w-full px-4 md:px-24">
-            <div className="absolute top-0 right-0 -z-10 h-60 w-full bg-linear-to-t from-[#7A3DE2] to-[#43217C]" />
-            <h4 className="typography-18 -bold md:typography-20-bold py-4 text-center text-white md:py-6">
+        <motion.section
+            className="px relative mb-15 w-full px-4 md:px-24"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+            variants={containerVariants}
+        >
+            <motion.div
+                className="absolute top-0 right-0 -z-10 h-60 w-full bg-linear-to-t from-[#7A3DE2] to-[#43217C]"
+                initial={{ scaleX: 0 }}
+                whileInView={{ scaleX: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, ease: "easeOut" }}
+                style={{ originX: 1 }}
+            />
+
+            <motion.h4
+                className="typography-18 -bold md:typography-20-bold py-4 text-center text-white md:py-6"
+                variants={slideVariants}
+            >
                 موانع رایج در دریافت خدمات تولید محتوا برای کسب‌وکارها
-            </h4>
+            </motion.h4>
 
             <Suspense
                 fallback={
@@ -73,12 +106,14 @@ function SliderOrganism() {
                             <div
                                 className={`border-grey-100 flex min-h-[198px] flex-col items-center justify-center gap-2 rounded-lg border bg-white px-4 pt-2 text-center md:min-h-56.5 md:pt-6`}
                             >
-                                <Image
-                                    width={40}
-                                    height={40}
-                                    alt={`silde-icon-${slide.id}`}
-                                    src={`/image/Slider Icons/${slide.icon}`}
-                                />
+                                <div>
+                                    <Image
+                                        width={40}
+                                        height={40}
+                                        alt={`silde-icon-${slide.id}`}
+                                        src={`/image/Slider Icons/${slide.icon}`}
+                                    />
+                                </div>
                                 <h4 className="typography-12-bold">
                                     {slide.title}
                                 </h4>
@@ -128,67 +163,8 @@ function SliderOrganism() {
                     </CtButton>
                 </Swiper>
             </Suspense>
-        </section>
+        </motion.section>
     );
 }
 
 export default SliderOrganism;
-
-const slidesData: Array<SliderType> = [
-    {
-        id: 1,
-        title: "نگرانی از هزینه‌های تبلیغات",
-        content:
-            "برخی افراد ممکن است تصور کنند که تبلیغات هزینه‌بر است؛ اما پرشین سایت با ارائه سود بالا، این هزینه‌ها را جبران می‌کند.",
-        icon: "expenses.svg",
-    },
-    {
-        id: 2,
-        title: "ترس از پیچیدگی مدیریت",
-        content:
-            "مدیران ممکن است نگران دشواری مدیریت کمپین‌ها باشند، اما ما تمامی فرآیندها را به ساده‌ترین شکل ممکن ارائه می‌دهیم.",
-        icon: "Fear of management complexity.svg",
-    },
-    {
-        id: 3,
-        title: "تصور زمان‌بر بودن نتایج",
-        content:
-            "برخی از افراد نگران این هستند که نتایج تبلیغات دیر به دست آید، در حالی که پرشین سایت با سرعت بالا، شما را در دستیابی به نتایج مطلوب یاری می‌کند.",
-        icon: "Imagining the time-consuming nature of the results.svg",
-    },
-    {
-        id: 4,
-        title: "ناآگاهی از تأثیر تبلیغات",
-        content:
-            " بسیاری از افراد نمی‌دانند که کمپین‌های تبلیغاتی چگونه می‌توانند منجر به افزایش فروش شوند؛ ما این تأثیرات را به وضوح برای شما نمایش خواهیم داد.",
-        icon: "Ignorance of the effect of advertising.svg",
-    },
-    {
-        id: 5,
-        title: "نبود استراتژی مشخص",
-        content:
-            "نگران هماهنگی با اهداف کسب‌وکار خود نباشید؛ پرشین سایت برنامه‌ای متناسب با نیازهای شما طراحی خواهد کرد.",
-        icon: "Lack of clear strategy.svg",
-    },
-    {
-        id: 6,
-        title: "عدم تخصص تیم در تبلیغات",
-        content:
-            "اگر تیم شما تجربه کافی در زمینه تبلیغات ندارد، ما تمامی فرآیندها را به صورت حرفه‌ای و با کیفیت بالا انجام خواهیم داد.",
-        icon: "Advertising.svg",
-    },
-    {
-        id: 7,
-        title: "دغدغه هدر رفتن بودجه",
-        content:
-            " اگر نگران عدم کسب نتیجه هستید، پرشین سایت با برنامه‌ریزی دقیق به شما اطمینان می‌دهد که از بودجه خود به بهترین نحو استفاده خواهید کرد.",
-        icon: "Waste of funds.svg",
-    },
-    {
-        id: 8,
-        title: "نداشتن برنامه برای رشد",
-        content:
-            "اگر استراتژی مشخصی برای رشد ندارید، پرشین سایت نقشه راه جامعی برای شما طراحی خواهد کرد.",
-        icon: "Growth plan.svg",
-    },
-];

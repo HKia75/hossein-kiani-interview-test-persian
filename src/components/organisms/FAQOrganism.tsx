@@ -14,7 +14,7 @@ interface FAQSectionProps {
     defaultOpenIndex?: number;
 }
 
-export const FAQOrganism: React.FC<FAQSectionProps> = ({
+const FAQOrganism: React.FC<FAQSectionProps> = ({
     faqs,
     defaultOpenIndex = -1,
 }) => {
@@ -48,3 +48,4 @@ export const FAQOrganism: React.FC<FAQSectionProps> = ({
         </section>
     );
 };
+export default FAQOrganism;
