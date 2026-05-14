@@ -2,7 +2,11 @@ import Link from "next/link";
 import React, { ButtonHTMLAttributes, ReactNode } from "react";
 import CtLoadingIcon from "./icons/CtLoadingIcon";
 
-export type ButtonVariant = "primary" | "secondaryGray" | "transparent";
+export type ButtonVariant =
+    | "primary"
+    | "secondaryGray"
+    | "secondaryWhite"
+    | "transparent";
 export type IconVariant = "default" | "only" | "none";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -21,7 +25,11 @@ const variantClasses: Record<ButtonVariant, string> = {
   `,
     secondaryGray: `
     bg-black-500  text-white
-    hover: bg-black-500/70  active: bg-black-500/70 
+    hover: bg-black-500/70  active:bg-black-500/70 
+  `,
+    secondaryWhite: ` 
+    bg-white border border-grey-100
+    hover: bg-white/70  active:bg-white/70  
   `,
     transparent: `
     bg-transparent hover:bg-service-purple/10  active:outline-none

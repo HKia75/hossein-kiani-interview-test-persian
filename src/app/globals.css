@@ -77,18 +77,26 @@ body {
     font-family: IRANSansXFaNum, ui-sans-serif, system-ui, sans-serif;
 }
 
-@utility typography-24bold {
+@utility typography-24-bold {
     font-weight: 700;
     font-size: 24px;
     line-height: 180%;
     letter-spacing: 0%;
 }
-@utility typography-18-demi {
-    font-weight: 600;
-    font-size: 18px;
-    line-height: 200%;
+@utility typography-20-bold {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 180%;
     letter-spacing: 0%;
 }
+@utility typography-18-bold {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 180%;
+    letter-spacing: 0%;
+}
+
 @utility typography-16-bold {
     font-weight: 700;
     font-size: 16px;
@@ -101,17 +109,17 @@ body {
     line-height: 180%;
     letter-spacing: 0%;
 }
-@utility typography-18-bold {
+@utility typography-12-bold {
     font-weight: 700;
-    font-style: Bold;
-    font-size: 18px;
+    font-size: 12px;
     line-height: 180%;
     letter-spacing: 0%;
 }
-@utility typography-20-bold {
-    font-weight: 700;
-    font-size: 20px;
-    line-height: 180%;
+
+@utility typography-18-demi {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 200%;
     letter-spacing: 0%;
 }
 @utility typography-14-demi {
@@ -120,6 +128,7 @@ body {
     line-height: 180%;
     letter-spacing: 0%;
 }
+
 @utility typography-18-medium {
     font-weight: 500;
     font-size: 18px;
@@ -135,6 +144,12 @@ body {
 @utility typography-14-medium {
     font-weight: 500;
     font-size: 14px;
+    line-height: 180%;
+    letter-spacing: 0%;
+}
+@utility typography-12-medium {
+    font-weight: 500;
+    font-size: 12px;
     line-height: 180%;
     letter-spacing: 0%;
 }
