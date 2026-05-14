@@ -1,150 +1,140 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --background: #ffffff;
+    --foreground: #171717;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-  --color-black-900: #141414;
-  --color-black-500: #303030;
-  --color-grey-900: #515151;
-  --color-service-purple: #7a3de2;
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
+    --color-black-900: #141414;
+    --color-black-500: #303030;
+    --color-black-200: #a0a0a0;
+    --color-grey-900: #515151;
+    --color-grey-100: #ececec;
+    --color-service-purple: #7a3de2;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* @media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0a0a0a;
+        --foreground: #ededed;
+    }
+} */
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 @font-face {
-  font-family: IRANSansXFaNum;
-  font-style: normal;
-  font-weight: 400;
-  src:
-    url("/fonts/woff/IRANSansXFaNum-regular.woff") format("woff"),
-      url("/fonts/woff2/IRANSansXFaNum-regular.woff2") format("woff2");
+    font-family: IRANSansXFaNum;
+    font-style: normal;
+    font-weight: 400;
+    src:
+        url("/fonts/IRANSansX-new/woff/IRANSansXFaNum-regular.woff")
+            format("woff"),
+          url("/fonts/IRANSansX-new/woff2/IRANSansXFaNum-regular.woff2")
+            format("woff2");
 }
 
 @font-face {
-  font-family: IRANSansXFaNum;
-  font-style: normal;
-  font-weight: 500;
-  src:
-    url("/fonts/woff/IRANSansXFaNum-medium.woff") format("woff"),
-    url("/fonts/woff2/IRANSansXFaNum-medium.woff2") format("woff2");
+    font-family: IRANSansXFaNum;
+    font-style: normal;
+    font-weight: 500;
+    src:
+        url("/fonts/IRANSansX-new/woff/IRANSansXFaNum-medium.woff")
+            format("woff"),
+        url("/fonts/IRANSansX-new/woff2/IRANSansXFaNum-medium.woff2")
+            format("woff2");
 }
 
 @font-face {
-  font-family: IRANSansXFaNum;
-  font-style: normal;
-  font-weight: 600;
-  src:
-    url("/fonts/woff/IRANSansXFaNum-demiBold.woff") format("woff"),
-      url("/fonts/woff2/IRANSansXFaNum-demiBold.woff2") format("woff2");
+    font-family: IRANSansXFaNum;
+    font-style: normal;
+    font-weight: 600;
+    src:
+        url("/fonts/IRANSansX-new/woff/IRANSansXFaNum-demiBold.woff")
+            format("woff"),
+          url("/fonts/IRANSansX-new/woff2/IRANSansXFaNum-demiBold.woff2")
+            format("woff2");
 }
 @font-face {
-  font-family: IRANSansXFaNum;
-  font-style: normal;
-  font-weight: 700;
-  src:
-    url("/fonts/woff/IRANSansXFaNum-Bold.woff") format("woff"),
-      url("/fonts/woff2/IRANSansXFaNum-Bold.woff2") format("woff2");
+    font-family: IRANSansXFaNum;
+    font-style: normal;
+    font-weight: 700;
+    src:
+        url("/fonts/IRANSansX-new/woff/IRANSansXFaNum-Bold.woff") format("woff"),
+          url("/fonts/IRANSansX-new/woff2/IRANSansXFaNum-Bold.woff2")
+            format("woff2");
 }
 
-.custom-font {
-  font-family: IRANSansXFaNum, ui-sans-serif, system-ui, sans-serif;
+* {
+    font-family: IRANSansXFaNum, ui-sans-serif, system-ui, sans-serif;
 }
 
 @utility typography-24bold {
-  font-weight: 700;
-  font-style: Bold;
-  font-size: 24px;
-  leading-trim: NONE;
-  line-height: 180%;
-  letter-spacing: 0%;
-  text-align: right;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 180%;
+    letter-spacing: 0%;
 }
 @utility typography-18-demi {
-  font-weight: 600;
-  font-style: DemiBold;
-  font-size: 18px;
-  leading-trim: NONE;
-  line-height: 200%;
-  letter-spacing: 0%;
-  text-align: right;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 200%;
+    letter-spacing: 0%;
 }
 @utility typography-16-bold {
-  font-weight: 700;
-  font-style: Bold;
-  font-size: 16px;
-  leading-trim: NONE;
-  line-height: 180%;
-  letter-spacing: 0%;
-  text-align: right;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 180%;
+    letter-spacing: 0%;
 }
 @utility typography-14-bold {
-  font-weight: 700;
-  font-style: Bold;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 180%;
-  letter-spacing: 0%;
-  text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 180%;
+    letter-spacing: 0%;
 }
 @utility typography-18-bold {
-  font-weight: 700;
-  font-style: Bold;
-  font-size: 18px;
-  leading-trim: NONE;
-  line-height: 180%;
-  letter-spacing: 0%;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 180%;
+    letter-spacing: 0%;
 }
 @utility typography-20-bold {
-  font-weight: 700;
-  font-style: Bold;
-  font-size: 20px;
-  leading-trim: NONE;
-  line-height: 180%;
-  letter-spacing: 0%;
-  text-align: right;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 180%;
+    letter-spacing: 0%;
 }
 @utility typography-14-demi {
-  font-weight: 600;
-  font-style: DemiBold;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 180%;
-  letter-spacing: 0%;
-  text-align: right;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 180%;
+    letter-spacing: 0%;
+}
+@utility typography-18-medium {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    letter-spacing: 0%;
 }
 @utility typography-16-medium {
-  font-weight: 500;
-  font-style: Medium;
-  font-size: 16px;
-  leading-trim: NONE;
-  line-height: 200%;
-  letter-spacing: 0%;
-  text-align: right;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 200%;
+    letter-spacing: 0%;
 }
 @utility typography-14-medium {
-  font-weight: 500;
-  font-style: Medium;
-  font-size: 14px;
-  leading-trim: NONE;
-  line-height: 180%;
-  letter-spacing: 0%;
-  text-align: center;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 180%;
+    letter-spacing: 0%;
 }
