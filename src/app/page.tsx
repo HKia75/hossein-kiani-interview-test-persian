@@ -1,12 +1,12 @@
 import CtButton from "@/components/atoms/CtButton";
+import CounselingRequestFormOrganism from "@/components/organisms/CounselingRequestFormOrganism";
 import SliderOrganism from "@/components/organisms/SliderOrganism";
 import Image from "next/image";
-import { Suspense } from "react";
 
 export default function Home() {
     return (
         <>
-            <section className="flex w-full flex-col items-center px-6 py-10 md:flex-row-reverse md:px-30 md:py-8">
+            <section className="flex w-full flex-col items-center bg-white px-6 py-10 md:flex-row-reverse md:px-30 md:py-8">
                 <div className="w-full">
                     <Image
                         className="md:max-w-172.5"
@@ -34,6 +34,8 @@ export default function Home() {
             </section>
 
             <SliderOrganism />
+
+            <CounselingRequestFormOrganism />
         </>
     );
 }

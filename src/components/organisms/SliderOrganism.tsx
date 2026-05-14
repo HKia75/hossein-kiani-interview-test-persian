@@ -17,7 +17,7 @@ interface SliderType {
 
 function SliderOrganism() {
     return (
-        <section className="px relative my-15 w-full px-4 md:px-24">
+        <section className="px relative mb-15 w-full px-4 md:px-24">
             <div className="absolute top-0 right-0 -z-10 h-60 w-full bg-linear-to-t from-[#7A3DE2] to-[#43217C]" />
             <h4 className="typography-18 -bold md:typography-20-bold py-4 text-center text-white md:py-6">
                 موانع رایج در دریافت خدمات تولید محتوا برای کسب‌وکارها
